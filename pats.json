@@ -11,7 +11,7 @@
       "installed_at": [
         "Godimas101/.github repo secret PAT_GODIMAS_PROJECT"
       ],
-      "created": "2026-10-03 (regenerated, tcs-docs#153)",
+      "created": "2026-12-13 (regenerated, tcs-docs#390)",
       "expires": "never",
       "scope": "project + repo (classic PAT scopes)",
       "used_by": [
@@ -29,9 +29,9 @@
       "type": "classic",
       "owner": "Godimas101 (user)",
       "installed_at": [
-        "n8n credential 'PAT_godimas_sync_n8n' (githubApi, id QhZR5QjgFaW12Qz9; named 'GitHub account' until tcs-docs#153)"
+        "n8n credential 'PAT_godimas_sync_n8n' (githubApi, id QhZR5QjgFaW12Qz9; named 'GitHub account' until tcs-docs#153); Allowed HTTP Request Domains: api.github.com only since 2026-12-13 (tcs-workflows#138)"
       ],
-      "created": "2026-04-14 (n8n credential creation date; underlying PAT may be older)",
+      "created": "2026-12-13 (regenerated, tcs-docs#390)",
       "expires": "never",
       "scope": "repo (classic PAT)",
       "used_by": [
@@ -53,7 +53,7 @@
       "installed_at": [
         "gitpush-mod org secret PAT_MOD_PROJECT (visibility=all; every gitpush-mod repo is public)"
       ],
-      "created": "2026-10-03 (regenerated, tcs-docs#153)",
+      "created": "2026-12-13 (regenerated, tcs-docs#390)",
       "expires": "never",
       "scope": "Organization Projects: Read + Write on gitpush-mod",
       "used_by": [
@@ -73,7 +73,7 @@
       "installed_at": [
         "The-Canadian-Space/tcs-docs repo secret PAT_TCS_PROJECT (the only copy; there is no org secret, checked 2026-10-03)"
       ],
-      "created": "2026-10-03 (regenerated, tcs-docs#153)",
+      "created": "2026-12-13 (regenerated, tcs-docs#390)",
       "expires": "never",
       "scope": "Organization Projects: Read + Write on The-Canadian-Space",
       "used_by": [
@@ -93,7 +93,7 @@
       "installed_at": [
         "The-Canadian-Space org secret PAT_TCS_PROJECT_WORKFLOWS (visibility=all), the only copy: TCS is on GitHub Team since 2026-10-03 (tcs-docs#252), where org secrets reach the private repos too"
       ],
-      "created": "2026-10-03 (regenerated, tcs-docs#153)",
+      "created": "2026-12-13 (regenerated, tcs-docs#390)",
       "expires": "never",
       "scope": "Organization Projects: Read + Write on The-Canadian-Space (plus workflow scopes for reusable workflow auth — verify)",
       "used_by": [
@@ -110,7 +110,7 @@
       "installed_at": [
         "tcs-forum-watcher bot env var PAT_TCS_SYNC_FORUM (VPS: /opt/tcs/discord-forum-watcher/.env). No n8n copy any more."
       ],
-      "created": "unknown",
+      "created": "2026-12-13 (regenerated, tcs-docs#390)",
       "expires": "never",
       "scope": "Issues R+W on The-Canadian-Space org repos; Contents R+W on The-Canadian-Space/tcs-forum-watcher-attachments (for attachment persistence)",
       "used_by": [
@@ -127,7 +127,7 @@
       "installed_at": [
         "tcs-forum-watcher bot env var PAT_GODIMAS_SYNC_FORUM (VPS: /opt/tcs/discord-forum-watcher/.env). No n8n copy any more."
       ],
-      "created": "2026-08-16",
+      "created": "2026-12-13 (regenerated, tcs-docs#390)",
       "expires": "never",
       "scope": "Issues R+W on Godimas101 personal repos",
       "used_by": [
@@ -144,7 +144,7 @@
       "installed_at": [
         "tcs-forum-watcher bot env var PAT_MOD_SYNC_FORUM (VPS: /opt/tcs/discord-forum-watcher/.env). No n8n copy any more."
       ],
-      "created": "2026-08-16",
+      "created": "2026-12-13 (regenerated, tcs-docs#390)",
       "expires": "never",
       "scope": "Issues R+W on gitpush-mod org repos",
       "used_by": [
@@ -161,7 +161,7 @@
       "installed_at": [
         "Godimas101/personal-projects repo secret PAT_GODIMAS_CHART"
       ],
-      "created": "2026-10-03 (regenerated, tcs-docs#153)",
+      "created": "2026-12-13 (regenerated, tcs-docs#390)",
       "expires": "never",
       "scope": "Contents R/W on Godimas101/personal-projects only",
       "used_by": [
